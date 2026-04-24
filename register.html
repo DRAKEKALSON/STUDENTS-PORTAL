@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><h1>Student Registration</h1></header>
+<header>
+  <h1>Student Portal</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+<form>
+
+<fieldset>
+<legend>Personal Details</legend>
+Full Name: <input type="text" required><br>
+Date of Birth: <input type="date"><br>
+Gender:
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other<br>
+National ID/Passport: <input type="text">
+</fieldset>
+
+<fieldset>
+<legend>Contact Information</legend>
+Email: <input type="email" required><br>
+Phone Number: <input type="tel" required><br>
+Address:<br>
+<textarea></textarea>
+</fieldset>
+
+<fieldset>
+<legend>Academic Details</legend>
+Programme:
+<select>
+  <option>Computer Science</option>
+  <option>Business Administration</option>
+  <option>Engineering</option>
+  <option>Education</option>
+  <option>Medicine</option>
+</select><br>
+
+Year of Study: <input type="number" min="1" max="4"><br>
+
+Mode:
+<input type="radio" name="mode"> Full-time
+<input type="radio" name="mode"> Part-time
+</fieldset>
+
+<fieldset>
+<legend>Account Setup</legend>
+Username: <input type="text"><br>
+Password: <input type="password"><br>
+Confirm Password: <input type="password"><br>
+Profile Photo: <input type="file">
+</fieldset>
+
+<label>
+<input type="checkbox" required>
+I confirm the above information is true and correct
+</label><br><br>
+
+<button type="submit">Submit</button>
+<button type="reset">Clear</button>
+
+</form>
+
+<footer><p>&copy; 2026 Student Portal</p></footer>
+
+</body>
+</html>
